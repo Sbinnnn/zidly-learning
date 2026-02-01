@@ -1,0 +1,7 @@
+{
+  "name": "ZidLy: Educational Accessibility AI",
+  "description": "An AI-powered accommodation system that adjusts cognitive load for university students to ensure understanding of course materials without simplifying learning goals.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
